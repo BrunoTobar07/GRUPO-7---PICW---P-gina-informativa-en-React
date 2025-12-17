@@ -1,0 +1,6 @@
+[
+  { "id": 1, "title": "React Hooks desde cero", "description": "useState, useEffect y buenas prácticas.", "category": "Frontend", "level": "Básico", "duration": 6 },
+  { "id": 2, "title": "APIs con Node.js", "description": "Rutas, controladores y consumo desde frontend.", "category": "Backend", "level": "Intermedio", "duration": 8 },
+  { "id": 3, "title": "Git y GitHub", "description": "Flujo de trabajo, ramas, PR y despliegues.", "category": "Herramientas", "level": "Básico", "duration": 4 },
+  { "id": 4, "title": "SQL práctico", "description": "Consultas, joins y modelado básico.", "category": "Datos", "level": "Intermedio", "duration": 7 }
+]
