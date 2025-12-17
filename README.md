@@ -1,6 +1,6 @@
 # Proyecto React – Programación Integrativa de Componentes Web (PICW)
 
-## Grupo 6:
+## Grupo 7:
 - Bruno Tobar
 - Patricia Lapuerta
 - Samantha Novillo
